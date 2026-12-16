@@ -1,4 +1,5 @@
 # Unity 2D Slot Machine Game
+![Uploading image.png…]()
 
 A playable 3-reel 2D slot machine game built with **Unity 6 (`6000.6.10f1`)**, **C#**, and **WebGL** for the **Underpin Services** Game Development Internship Assignment.
 
